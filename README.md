@@ -1,4 +1,3 @@
-
 # Mixed-Signal Modelling and Simulation
 
 This is a learning project focused on analog and mixed-signal systems used in high-speed communications. My research background is in electrical machine modelling, signal analysis and simulation, so I wanted to work on a few examples outside that area and get more comfortable with C++ and mixed-signal behavioural modelling.
