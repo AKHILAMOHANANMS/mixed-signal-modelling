@@ -29,7 +29,7 @@ Here are a few results from the 10-bit case:
 
 The zero-jitter case also has no thermal noise. The remaining cases use 100 µV RMS thermal noise, with a −1 dBFS input throughout. Across the 18 cases without cubic distortion, the largest difference between the simulated and theoretical SNR is about 0.18 dB.
 
-![ADC SNR at different jitter levels](results/adc_snr.png)
+![ADC SNR at different jitter levels](Ciena_AMS_Portfolio_Readme_Revised/results/adc_snr.png)
 
 An important point here is that improving the ADC resolution does not necessarily improve the effective resolution when sampling-clock jitter is the dominant impairment.
 
@@ -42,7 +42,7 @@ This example is a linearized second-order type-II PLL model. It looks at the eff
 | 0.2 MHz | 3.895 µs | 65.53° |
 | 1 MHz | 0.779 µs | 65.53° |
 
-![PLL phase-step response](results/pll_step.png)
+![PLL phase-step response](Ciena_AMS_Portfolio_Readme_Revised/results/pll_step.png)
 
 The faster response illustrates one benefit of changing the loop dynamics. It is a linear phase-domain model, not a full nonlinear charge-pump PLL or a measurement of hardware lock time. I plan to reproduce it in Simulink next.
 
@@ -57,7 +57,7 @@ For the 200,000-symbol test:
 | Before equalization | 1,123 | 5.615 × 10⁻³ |
 | After equalization | 12 | 6 × 10⁻⁵ |
 
-![Bit errors before and after equalization](results/nrz_ber.png)
+![Bit errors before and after equalization](Ciena_AMS_Portfolio_Readme_Revised/results/nrz_ber.png)
 
 This is a basic communication-link simulation rather than a complete SerDes or coherent optical modem.
 
@@ -66,6 +66,7 @@ This is a basic communication-link simulation rather than a complete SerDes or c
 The examples require Python 3, NumPy, SciPy, Matplotlib and a C++17 compiler (g++). From the repository directory on Linux:
 
 ~~~bash
+cd Ciena_AMS_Portfolio_Readme_Revised
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
@@ -79,6 +80,8 @@ python nrz_link.py
 The ADC script also compiles and runs its C++ unit tests. The Python test suite has nine tests. Results and plots are saved in the results/ directory.
 
 ## Repository layout
+
+All project files are in the `Ciena_AMS_Portfolio_Readme_Revised/` folder.
 
 - **src/** — C++ ADC model and command-line program
 - **tests/** — C++ and Python tests
